@@ -1,0 +1,86 @@
+[21-Jun-2026 01:24:04 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ktqagbbg_hater.payment_orders' doesn't exist in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php:81
+Stack trace:
+#0 /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php(81): PDO->prepare()
+#1 /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php(194): Database->query()
+#2 {main}
+  thrown in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php on line 81
+[21-Jun-2026 01:30:49 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ktqagbbg_hater.payment_orders' doesn't exist in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php:81
+Stack trace:
+#0 /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php(81): PDO->prepare()
+#1 /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php(194): Database->query()
+#2 {main}
+  thrown in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php on line 81
+[21-Jun-2026 01:30:52 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ktqagbbg_hater.payment_orders' doesn't exist in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php:81
+Stack trace:
+#0 /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php(81): PDO->prepare()
+#1 /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php(194): Database->query()
+#2 {main}
+  thrown in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php on line 81
+[21-Jun-2026 01:31:35 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ktqagbbg_hater.payment_orders' doesn't exist in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php:81
+Stack trace:
+#0 /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php(81): PDO->prepare()
+#1 /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php(194): Database->query()
+#2 {main}
+  thrown in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php on line 81
+[21-Jun-2026 01:31:48 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ktqagbbg_hater.payment_orders' doesn't exist in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php:81
+Stack trace:
+#0 /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php(81): PDO->prepare()
+#1 /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php(194): Database->query()
+#2 {main}
+  thrown in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php on line 81
+[21-Jun-2026 01:32:53 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ktqagbbg_hater.payment_orders' doesn't exist in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php:81
+Stack trace:
+#0 /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php(81): PDO->prepare()
+#1 /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php(194): Database->query()
+#2 {main}
+  thrown in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php on line 81
+[21-Jun-2026 01:33:30 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ktqagbbg_hater.payment_orders' doesn't exist in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php:81
+Stack trace:
+#0 /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php(81): PDO->prepare()
+#1 /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php(194): Database->query()
+#2 {main}
+  thrown in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/config.php on line 81
+[20-Jun-2026 20:19:44 UTC] PHP Parse error:  syntax error, unexpected token "catch" in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 135
+[20-Jun-2026 20:19:46 UTC] PHP Parse error:  syntax error, unexpected token "catch" in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 135
+[20-Jun-2026 20:19:50 UTC] PHP Parse error:  syntax error, unexpected token "catch" in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 135
+[20-Jun-2026 20:20:02 UTC] PHP Parse error:  syntax error, unexpected token "catch" in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 135
+[20-Jun-2026 20:20:29 UTC] PHP Parse error:  syntax error, unexpected token "catch" in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 135
+[20-Jun-2026 20:20:43 UTC] PHP Parse error:  syntax error, unexpected token "catch" in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 135
+[20-Jun-2026 20:20:51 UTC] PHP Parse error:  syntax error, unexpected token "catch" in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 135
+[20-Jun-2026 20:21:53 UTC] PHP Parse error:  syntax error, unexpected token "catch" in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 135
+[20-Jun-2026 20:24:59 UTC] PHP Parse error:  syntax error, unexpected token "catch" in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 135
+[20-Jun-2026 20:25:00 UTC] PHP Parse error:  syntax error, unexpected token "catch" in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 135
+[20-Jun-2026 20:25:55 UTC] PHP Parse error:  syntax error, unexpected token "catch" in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 135
+[21-Jun-2026 11:08:38 UTC] PHP Parse error:  syntax error, unexpected token "catch" in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 135
+[21-Jun-2026 11:10:38 UTC] PHP Parse error:  syntax error, unexpected token "catch" in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 135
+[21-Jun-2026 11:10:43 UTC] PHP Parse error:  syntax error, unexpected token "catch" in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 135
+[21-Jun-2026 11:12:09 UTC] PHP Parse error:  syntax error, unexpected token "catch" in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 135
+[21-Jun-2026 11:19:23 UTC] PHP Parse error:  syntax error, unexpected token "elseif", expecting end of file in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 710
+[21-Jun-2026 11:19:26 UTC] PHP Parse error:  syntax error, unexpected token "elseif", expecting end of file in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 710
+[21-Jun-2026 11:20:41 UTC] PHP Parse error:  syntax error, unexpected token "elseif", expecting end of file in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 710
+[21-Jun-2026 11:33:14 UTC] PHP Parse error:  syntax error, unexpected token ":" in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 725
+[14-Jul-2026 17:31:10 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:10 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:10 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:10 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:10 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:10 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:10 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:10 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:10 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:10 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:43 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:43 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:43 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:43 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:43 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:43 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:43 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:43 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:43 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:43 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 17:31:43 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 551
+[14-Jul-2026 18:41:42 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function generateCsrfToken() in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/ktqagbbg/radiant-tan-anteater.95-217-197-232.cpanel.site/payments.php on line 8
