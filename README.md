@@ -1,405 +1,241 @@
-readme_content = """# 🏨 Hotel Management System
-
-A comprehensive, open-source web-based Hotel Management System built with **PHP**, **MySQL**, **JavaScript**, and **Bootstrap**. Designed to streamline hotel operations from room bookings to billing and reporting.
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![PHP](https://img.shields.io/badge/PHP-7.4%2B-blue.svg)](https://php.net)
-[![MySQL](https://img.shields.io/badge/MySQL-5.7%2B-orange.svg)](https://mysql.com)
+Here is a comprehensive `README.md` file created from analyzing the provided codebase. It follows a standard technical documentation format, explaining the project structure, setup, features, and technical details.
 
 ---
 
-## 📋 Table of Contents
+# Royal Hotel Management System
+**Version:** 2.0
+**Created:** 2026-06-16
+**Developer:** Royal Web Service (RWS)
 
-- [Features](#-features)
-- [Demo](#-demo)
-- [Tech Stack](#-tech-stack)
-- [Installation](#-installation)
-- [Database Setup](#-database-setup)
-- [Configuration](#-configuration)
-- [Usage](#-usage)
-- [Screenshots](#-screenshots)
-- [Project Structure](#-project-structure)
-- [API Endpoints](#-api-endpoints)
-- [Contributing](#-contributing)
-- [License](#-license)
-- [Contact](#-contact)
+A comprehensive, self-hosted Hotel Management System built with PHP, MySQL, and Bootstrap. It manages rooms, bookings, guests, billing (with GST), food & restaurant orders, staff, payroll, and includes a powerful self-hosted payment gateway.
 
 ---
 
-## ✨ Features
+## Table of Contents
 
-### 🛎️ Admin Panel
-- **Dashboard** — Real-time overview of bookings, revenue, occupancy rates, and guest statistics
-- **Room Management** — Add, edit, and categorize rooms with pricing, amenities, and availability status
-- **Booking Management** — Approve, reject, modify, or cancel reservations with instant status updates
-- **Check-in / Check-out** — Streamlined guest arrival and departure tracking with automated billing triggers
-- **Guest Management** — Maintain guest profiles, booking history, and contact details
-- **Billing & Invoicing** — Generate professional bills with UPI/QR code payment integration (configurable from database)
-- **Payment Settings** — Dynamic UPI ID configuration via admin settings (no hardcoding required)
-- **Staff Management** — Role-based user accounts (Admin, Receptionist, Manager)
-- **Reports & Analytics** — Booking reports, revenue summaries, occupancy trends, and exportable data
-- **Gallery & CMS** — Manage hotel photos, descriptions, and public-facing content
+- [Overview](#overview)
+- [Features](#features)
+- [System Requirements](#system-requirements)
+- [Installation & Setup](#installation--setup)
+- [Database Configuration](#database-configuration)
+- [File Structure](#file-structure)
+- [Core Modules](#core-modules)
+- [Security & Authentication](#security--authentication)
+- [GST & Billing System](#gst--billing-system)
+- [Self-Hosted Payment Gateway](#self-hosted-payment-gateway)
+- [Screenshots (Conceptual)](#screenshots-conceptual)
+- [Troubleshooting & Common Issues](#troubleshooting--common-issues)
 
-### 🌐 Guest Portal
-- **Room Browsing** — Filter rooms by type, price, capacity, and availability with photo galleries
-- **Online Booking** — Real-time reservation system with date picker and instant confirmation
-- **User Registration / Login** — Secure guest accounts with booking history and profile management
-- **Booking Status Tracking** — View current and past reservation statuses
-- **Contact & Enquiry** — Reach hotel staff directly through integrated contact forms
-- **Responsive Design** — Fully mobile-optimized interface for booking on any device
+## Overview
+This system is a complete hotel management solution. It provides a unified dashboard to manage daily hotel operations, from room occupancy and guest check-ins/check-outs to generating tax-compliant bills and managing staff payroll.
 
-### 🔒 Security & Performance
-- **Password Hashing** — Secure bcrypt encryption for all user credentials
-- **Session Management** — Secure PHP sessions with timeout protection
-- **SQL Injection Prevention** — Prepared statements and input sanitization throughout
-- **XSS Protection** — Output encoding and Content Security Policy headers
-- **Responsive UI** — Bootstrap 5 framework with custom hotel-themed styling
+## Features
 
----
+### Core Management
+- **Room Management:** Add, update, and change status (Available, Occupied, Maintenance) of rooms.
+- **Bookings:** Create new bookings with guest details, check-in/out, and auto-calculate total amounts based on room price and nights.
+- **Guest Management:** Maintain a database of guests, including ID proof and contact details.
+- **Billing:** Generate GST-compliant invoices (with CGST/SGST breakdown), track payments (paid, partial, unpaid), and print bills.
 
-## 🎥 Demo
+### Food & Restaurant
+- **Menu Management:** Categorize food items, set prices (selling and cost prices), and track availability.
+- **Order Management:** Place food orders (dine-in, room service, takeaway) and update their status.
+- **Revenue Tracking:** Revenue from food orders is tracked separately in reports.
 
-| Role | URL | Username | Password |
-|------|-----|----------|----------|
-| **Admin** | `/admin/` | `admin` | `admin123` |
-| **Guest** | `/` | Sign up or use demo account | — |
+### Staff & Payroll
+- **Staff Management:** Manage employee profiles, departments, and designations.
+- **Attendance:** Mark staff attendance with check-in/out times and calculate overtime hours.
+- **Salary & Payroll:** Auto-calculate salary breakdowns (per minute, hour, day, etc.), process monthly salaries with allowances/deductions, and mark payments.
 
-> ⚠️ **Note:** Change default credentials immediately after first login for security.
+### Financial & Reporting
+- **GST Reports:** View a summary of GST collected (CGST, SGST) and net GST payable based on sales and expenses.
+- **Profit & Loss:** View a monthly statement of income (room revenue + food revenue) vs expenses (operating costs + salaries).
+- **Self-Hosted Payment Gateway:** A fully integrated, third-party-free payment system. It can generate payment orders and QR codes for UPI payments.
 
----
+### Payment Gateway
+- **Self-Hosted & Secure:** No third-party APIs (Razorpay/Stripe) are used. All transactions are internal.
+- **QR Code Payments:** Generate dynamic UPI QR codes for walk-in guests.
+- **Manual Payment Entry:** Record offline payments.
+- **Transaction Management:** View a complete history of all transactions (success, pending, failed, refunded).
+- **API Key Management:** As an admin, you can generate and revoke API keys for external access.
 
-## 🛠️ Tech Stack
+## System Requirements
 
-| Layer | Technology | Version |
-|-------|-----------|---------|
-| **Backend** | PHP | 7.4+ |
-| **Database** | MySQL / MariaDB | 5.7+ / 10.4+ |
-| **Frontend** | HTML5, CSS3, JavaScript | — |
-| **Framework** | Bootstrap | 5.x |
-| **Icons** | Font Awesome | 6.x |
-| **Charts** | Chart.js | 3.x |
-| **Server** | Apache / Nginx | 2.4+ / 1.18+ |
+- **PHP:** 7.4 or higher (8.x recommended)
+- **Database:** MySQL 5.7 / MariaDB 10.4 or higher
+- **Web Server:** Apache / Nginx
+- **PHP Extensions:** `mysqli`, `pdo_mysql`, `openssl`, `fileinfo`, `json`, `session`
+- **Composer:** (Optional) Not required as the project uses no external PHP libraries.
 
----
+## Installation & Setup
 
-## 🚀 Installation
+1.  **Clone/Download the Project:**
+    Download all the files to your web server's document root (e.g., `/var/www/html/` or `public_html/`).
 
-### Prerequisites
-- [XAMPP](https://www.apachefriends.org/) / [WAMP](https://www.wampserver.com/) / [MAMP](https://www.mamp.info/) or any LAMP stack
-- PHP 7.4 or higher
-- MySQL 5.7 or higher
-- Web browser (Chrome, Firefox, Edge, Safari)
+2.  **Configure the Database:**
+    - Create a new MySQL database and user.
+    - Import the `ktqagbbg_hater.sql` file into your new database. This will create all necessary tables and seed some initial data (admin user, rooms, food categories, etc.).
 
-### Step-by-Step Setup
+3.  **Update Configuration:**
+    Open the `config.php` file and update the database credentials with your own.
+    ```php
+    // config.php
+    define('DB_HOST', 'localhost');
+    define('DB_USER', 'your_database_username');
+    define('DB_PASS', 'your_database_password');
+    define('DB_NAME', 'your_database_name');
+    ```
 
-```bash
-# 1. Clone the repository
-git clone https://github.com/yourusername/hotel-management-system.git
+4.  **File Permissions:**
+    - Ensure the `uploads/` directory (and its subfolders like `uploads/logo/`, `uploads/food/`) is writable by your web server. This is where the system will store uploaded images.
+    - Create the `logs/` directory in the root of the project and make it writable (for SMS and error logging).
 
-# 2. Move to your web server directory (XAMPP example)
-cd hotel-management-system
-mv * /opt/lampp/htdocs/hotel/        # Linux
-# OR copy to C:\xampp\htdocs\hotel\  # Windows
+5.  **Base URL:**
+    Update the `BASE_URL` constant in `config.php` to point to your installation's root URL.
+    ```php
+    define('BASE_URL', 'http://your-domain.com/');
+    ```
 
-# 3. Start Apache and MySQL via XAMPP Control Panel
+6.  **Default Admin Login:**
+    The system comes with a pre-seeded administrator account.
 
-# 4. Open phpMyAdmin (http://localhost/phpmyadmin)
-#    Create a new database named 'hotel_db'
+    - **Username:** `admin`
+    - **Password:** `admin123`
 
-# 5. Import the database schema
-#    File: database/hotel_db.sql
+## Database Configuration
 
-# 6. Configure database connection (see Configuration section)
+The database includes the following key tables:
 
-# 7. Access the application
-#    Admin: http://localhost/hotel/admin/
-#    Guest: http://localhost/hotel/
-```
+- `users`: System users.
+- `rooms`: Room inventory and details.
+- `guests`: Guest profiles.
+- `bookings`: Booking records.
+- `bills` & `bill_items`: Invoices and their line items.
+- `food_categories` & `food_items`: Restaurant menu.
+- `food_orders` & `food_order_items`: Food orders.
+- `staff`: Staff records.
+- `staff_attendance`: Daily attendance.
+- `salary_payments`: Payroll records.
+- `payment_orders`, `payment_logs`, `api_keys`: Self-hosted payment gateway tables.
+- `hotels`: Hotel information (name, address, GST, logo).
 
----
-
-## 🗄️ Database Setup
-
-### Option 1: Import SQL File (Recommended)
-1. Open **phpMyAdmin** (`http://localhost/phpmyadmin`)
-2. Create database: `hotel_db` (or your preferred name)
-3. Select the database → **Import** tab
-4. Choose `database/hotel_db.sql` from the project folder
-5. Click **Go**
-
-### Option 2: Manual Setup
-```sql
-CREATE DATABASE hotel_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE hotel_db;
--- Run table creation scripts from /database/schema.sql
-```
-
-### Key Tables
-| Table | Purpose |
-|-------|---------|
-| `users` | Admin and staff accounts |
-| `guests` | Registered guest profiles |
-| `rooms` | Room inventory and details |
-| `room_types` | Room categories and pricing |
-| `bookings` | Reservation records |
-| `payments` | Transaction and billing data |
-| `payment_settings` | Configurable UPI/payment details |
-| `gallery` | Hotel images and media |
-| `enquiries` | Guest contact form submissions |
-
----
-
-## ⚙️ Configuration
-
-### Database Connection (`config/database.php`)
-```php
-<?php
-// Database configuration
-define('DB_HOST', 'localhost');
-define('DB_USER', 'root');          // Your MySQL username
-define('DB_PASS', '');              // Your MySQL password
-define('DB_NAME', 'hotel_db');      // Your database name
-
-// Create connection
-$conn = new mysqli(DB_HOST, DB_USER, DB_PASS, DB_NAME);
-
-// Check connection
-if ($conn->connect_error) {
-    die("Connection failed: " . $conn->connect_error);
-}
-?>
-```
-
-### Payment Settings (Admin Panel)
-Navigate to **Admin → Settings → Payment** to configure:
-- **UPI ID** — Your business UPI address (e.g., `hotel@upi`)
-- **Brand Logo** — Displayed on bills and QR codes
-- **Tax Rates** — GST / service tax percentages
-- **Currency** — Default currency symbol and format
-
-> 💡 **Pro Tip:** All payment settings are stored in the `payment_settings` table and fetched dynamically — no hardcoded values needed!
-
----
-
-## 📖 Usage
-
-### Admin Workflow
-1. **Login** to admin panel with provided credentials
-2. **Add Room Types** — Define categories (Deluxe, Suite, Standard) with pricing
-3. **Add Rooms** — Assign room numbers to categories
-4. **Manage Bookings** — Approve incoming reservations or create walk-in bookings
-5. **Check-in Guests** — Verify bookings and mark rooms as occupied
-6. **Generate Bills** — Auto-calculate room charges, taxes, and extras
-7. **Process Check-out** — Finalize billing and free up room inventory
-
-### Guest Workflow
-1. **Browse** available rooms by date and type
-2. **Book** selected room with guest details
-3. **Receive Confirmation** — Booking ID and status via email/SMS (if configured)
-4. **Check Status** — Login anytime to view booking progress
-5. **Contact Hotel** — Use enquiry form for special requests
-
----
-
-## 📸 Screenshots
-
-| Dashboard | Room Management | Booking Calendar |
-|-----------|-------------------|------------------|
-| ![Dashboard](screenshots/dashboard.png) | ![Rooms](screenshots/rooms.png) | ![Calendar](screenshots/calendar.png) |
-
-| Guest Booking | Admin Billing | Payment QR |
-|---------------|-------------|----------|
-| ![Booking](screenshots/booking.png) | ![Billing](screenshots/billing.png) | ![QR](screenshots/qr.png) |
-
----
-
-## 📁 Project Structure
+## File Structure
 
 ```
-hotel-management-system/
-├── admin/                      # Admin panel files
-│   ├── index.php              # Admin dashboard
-│   ├── rooms.php              # Room management
-│   ├── bookings.php           # Booking management
-│   ├── checkin.php            # Check-in interface
-│   ├── checkout.php           # Check-out & billing
-│   ├── payments.php           # Payment processing
-│   ├── settings.php           # System configuration
-│   ├── reports.php            # Analytics & reports
-│   ├── guests.php             # Guest directory
-│   ├── staff.php              # User management
-│   ├── includes/
-│   │   ├── header.php         # Admin header template
-│   │   ├── sidebar.php        # Navigation sidebar
-│   │   ├── footer.php         # Admin footer template
-│   │   └── auth_check.php     # Session authentication
-│   └── assets/
-│       ├── css/               # Admin stylesheets
-│       ├── js/                # Admin JavaScript
-│       └── images/            # Admin assets
-│
-├── assets/                     # Public assets
-│   ├── css/                   # Main stylesheet (bootstrap, custom)
-│   ├── js/                    # Main JavaScript files
-│   ├── images/                # Hotel photos, logos
-│   └── uploads/               # User-generated uploads
-│
-├── config/                     # Configuration files
-│   ├── database.php           # Database connection
-│   └── constants.php          # Global constants
-│
-├── database/                   # Database files
-│   ├── hotel_db.sql           # Full database dump
-│   └── schema.sql             # Table structure only
-│
-├── includes/                   # Shared PHP components
-│   ├── functions.php          # Helper functions
-│   ├── db_connect.php         # Connection wrapper
-│   └── session.php            # Session handling
-│
-├── pages/                      # Public pages
-│   ├── index.php              # Home page
-│   ├── rooms.php              # Room listing
-│   ├── booking.php            # Booking form
-│   ├── about.php              # About hotel
-│   ├── gallery.php            # Photo gallery
-│   ├── contact.php            # Contact form
-│   └── login.php              # Guest login
-│
-├── print/                      # Printable documents
-│   ├── bill.php               # Invoice template
-│   ├── receipt.php            # Payment receipt
-│   └── report.php             # Report print view
-│
-├── api/                        # AJAX endpoints
-│   ├── check_availability.php
-│   ├── get_room_details.php
-│   ├── update_booking_status.php
-│   └── process_payment.php
-│
-├── .htaccess                   # URL rewriting & security
-├── README.md                   # This file
-└── LICENSE                     # MIT License
+/
+├── billing.php
+├── bookings.php
+├── config.php
+├── dashboard.php
+├── food-management.php
+├── gst-reports.php
+├── guests.php
+├── ktqagbbg_hater.sql
+├── login.php
+├── logout.php
+├── notifications.php
+├── payments.php
+├── print-bill.php
+├── profile.php
+├── profit-loss.php
+├── register.php
+├── rooms.php
+├── salary.php
+├── settings.php
+├── staff.php
+├── PAYMENT_GATEWAY_README.md
+├── payment_schema.sql
+├── .htaccess (if any)
+├── logs/
+│   └── sms.log
+└── uploads/
+    ├── food/
+    ├── logo/
+    └── ...
 ```
+
+## Core Modules
+
+### Dashboard
+The main landing page after login. It provides quick statistics on room occupancy, today's bookings, revenue, staff count, and pending salaries. It also includes a chart for revenue trends and quick action buttons for common tasks.
+
+### Room & Booking Management
+- Create new rooms and manage their status.
+- Create bookings for guests, automatically marking rooms as 'occupied'.
+- Check-in and check-out guests, which generates a bill and frees up the room.
+
+### Guest Management
+- Store and manage guest profiles, including contact details and ID proof.
+- Track a guest's booking history and last visit.
+
+### Billing & Invoices
+- Bills are generated based on a booking. The system automatically calculates the room charge.
+- You can manually add extra items (like food, services) to a bill before generation.
+- Bills include a complete GST breakdown (CGST & SGST) as per Indian tax laws.
+
+### Food Management
+- Categorize food items (Breakfast, Lunch, etc.).
+- Add items with selling price, cost price, and an image.
+- Place orders against a guest/room or as a walk-in.
+- Track and update the order's status (Placed, Preparing, Ready, Delivered).
+
+### Staff & Payroll
+- Staff profiles are linked to attendance and salary.
+- The salary module automatically calculates financial breakdowns (per minute/hour/day) for accurate payroll processing.
+- It supports allowances (HRA, DA, TA), deductions, and overtime calculations.
+
+## Security & Authentication
+
+- **Login System:** Uses password hashing (`password_hash()`/`password_verify()`) for secure authentication.
+- **Session Management:** Persistent sessions with `session_start()`.
+- **Access Control:** The system checks for user roles (`admin`, `manager`, `receptionist`, `staff`).
+- **Input Sanitization:** User inputs are sanitized using a custom `sanitize()` function to prevent XSS attacks.
+- **SQL Injection:** The system uses **PDO prepared statements** throughout the codebase to prevent SQL injection.
+- **API Key Security:** API keys and secrets are hashed (SHA-256 + bcrypt) before being stored in the database.
+
+## GST & Billing System
+
+- The system is pre-configured for Indian GST with a default rate of 18% (9% CGST + 9% SGST).
+- These rates are defined as constants in `config.php`:
+  ```php
+  define('GST_RATE', 18.00);
+  define('CGST_RATE', 9.00);
+  define('SGST_RATE', 9.00);
+  ```
+- Bills display a clear breakdown of the subtotal, discount, CGST, SGST, and grand total.
+- The system can generate a formal tax invoice with the hotel's GSTIN.
+
+## Self-Hosted Payment Gateway
+
+This is a unique feature of this system, designed for hotel owners who want full control over their payment process without relying on third-party providers like Razorpay.
+
+### Key Concepts
+- **No Third-Party APIs:** All transactions are recorded internally. You are the primary authority.
+- **Transaction Verification:** Security is ensured via a SHA-256 token-based system, verifying that internal transactions haven't been tampered with.
+- **Payment Orders:** An admin creates a payment order (which can be linked to a specific bill or be an ad-hoc payment). A unique `order_id` and `transaction_token` are generated.
+- **QR Payments:** The system can generate a dynamic UPI QR code for the customer to scan. The admin later verifies the payment by entering the UTR number.
+- **Manual Payments:** You can also record offline payments (cash, cheque, bank transfer) directly into the system.
+
+### API Access (Optional)
+- As the owner, you can generate API keys (with read/write/admin permissions) to integrate with mobile apps, POS systems, or other partner hotels.
+
+## Troubleshooting & Common Issues
+
+### 1. Error: `Connection failed`
+- **Solution:** Double-check your database credentials (`DB_HOST`, `DB_USER`, `DB_PASS`, `DB_NAME`) in `config.php`. Ensure the MySQL service is running.
+
+### 2. `404 Not Found` on sub-pages
+- **Solution:** Ensure the `BASE_URL` in `config.php` is set correctly to the root directory of your installation.
+
+### 3. Logo not uploading/appearing
+- **Solution:** Check the permissions of the `uploads/logo/` directory. It must be writable by the web server. Also, verify the file size is under 5MB and the file type is allowed (JPG, PNG, GIF, WEBP).
+
+### 4. Payment Gateway - QR Code not generating
+- **Solution:** Ensure the UPI ID is correctly set in `Settings > Payment Settings`. The default is `royalhotel@upi`. If the QR code doesn't appear, ensure the `qrcode.min.js` library is loading from the CDN.
+
+### 5. Login fails with "Invalid username or password"
+- **Solution:** Use the default credentials: `admin` / `admin123`. If you have changed the password, use the "Forgot Password" link or manually reset it via phpMyAdmin by hashing a new password with `password_hash('new_password', PASSWORD_DEFAULT)`.
 
 ---
 
-## 🔌 API Endpoints
-
-### Room Availability
-```http
-GET /api/check_availability.php?checkin=2026-07-25&checkout=2026-07-28&room_type=1
-```
-**Response:**
-```json
-{
-  "available": true,
-  "rooms": [
-    {"id": 101, "type": "Deluxe", "price": 2500},
-    {"id": 102, "type": "Deluxe", "price": 2500}
-  ]
-}
-```
-
-### Create Booking
-```http
-POST /api/create_booking.php
-Content-Type: application/x-www-form-urlencoded
-
-room_id=101&guest_name=John+Doe&email=john@example.com&checkin=2026-07-25&checkout=2026-07-28
-```
-
-### Update Payment Status
-```http
-POST /api/process_payment.php
-Content-Type: application/x-www-form-urlencoded
-
-booking_id=BK001&amount=7500&payment_method=upi&transaction_id=TXN123456
-```
-
----
-
-## 🤝 Contributing
-
-We welcome contributions! Please follow these steps:
-
-1. **Fork** the repository
-2. **Create** a feature branch: `git checkout -b feature/amazing-feature`
-3. **Commit** your changes: `git commit -m 'Add amazing feature'`
-4. **Push** to the branch: `git push origin feature/amazing-feature`
-5. **Open** a Pull Request
-
-### Contribution Guidelines
-- Follow PHP PSR-12 coding standards
-- Write meaningful commit messages
-- Update documentation for any new features
-- Ensure backward compatibility with PHP 7.4+
-- Test database migrations on MySQL 5.7
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
-```
-MIT License
-
-Copyright (c) 2026 [Your Name / Organization]
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
----
-
-## 📞 Contact
-
-For support, feature requests, or bug reports:
-
-- **Email:** support@yourhotel.com
-- **GitHub Issues:** [Open an Issue](https://github.com/yourusername/hotel-management-system/issues)
-- **Discussions:** [GitHub Discussions](https://github.com/yourusername/hotel-management-system/discussions)
-
----
-
-## 🙏 Acknowledgments
-
-- [Bootstrap](https://getbootstrap.com/) — Frontend framework
-- [Font Awesome](https://fontawesome.com/) — Icons library
-- [Chart.js](https://www.chartjs.org/) — Analytics charts
-- [jQuery](https://jquery.com/) — DOM manipulation
-- [DataTables](https://datatables.net/) — Advanced table features
-
----
-
-<div align="center">
-
-⭐ **Star this repository if you find it helpful!** ⭐
-
-Made with ❤️ for the hospitality industry
-
-</div>
-"""
-
-# Save to file
-with open('/mnt/agents/output/README.md', 'w', encoding='utf-8') as f:
-    f.write(readme_content)
-
-print("README.md created successfully!")
-print(f"File size: {len(readme_content)} characters")
+### Made with ❤️ by Royal Web Service (RWS)
