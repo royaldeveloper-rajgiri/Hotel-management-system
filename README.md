@@ -1,8 +1,8 @@
-Here is a comprehensive `README.md` file created from analyzing the provided codebase. It follows a standard technical documentation format, explaining the project structure, setup, features, and technical details.
-
----
-
 # Royal Hotel Management System
+
+```bash
+git clone https://github.com/royaldeveloper-rajgiri/Hotel-management-system.git
+```
 **Version:** 2.0
 **Created:** 2026-06-16
 **Developer:** Royal Web Service (RWS)
@@ -96,11 +96,7 @@ This system is a complete hotel management solution. It provides a unified dashb
     define('BASE_URL', 'http://your-domain.com/');
     ```
 
-6.  **Default Admin Login:**
-    The system comes with a pre-seeded administrator account.
-
-    - **Username:** `admin`
-    - **Password:** `admin123`
+6.  **Create your admin account:** Register the first admin via `register.php`, then disable public registration. Never use a shared or default password in production.
 
 ## Database Configuration
 
@@ -234,7 +230,7 @@ This is a unique feature of this system, designed for hotel owners who want full
 - **Solution:** Ensure the UPI ID is correctly set in `Settings > Payment Settings`. The default is `royalhotel@upi`. If the QR code doesn't appear, ensure the `qrcode.min.js` library is loading from the CDN.
 
 ### 5. Login fails with "Invalid username or password"
-- **Solution:** Use the default credentials: `admin` / `admin123`. If you have changed the password, use the "Forgot Password" link or manually reset it via phpMyAdmin by hashing a new password with `password_hash('new_password', PASSWORD_DEFAULT)`.
+- **Solution:** Check the credentials you created during setup. If you forgot the password, reset it via phpMyAdmin by storing a new `password_hash()` value for your admin user.
 
 ---
 
